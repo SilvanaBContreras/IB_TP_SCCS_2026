@@ -19,3 +19,4 @@ datos/*
 
 # Pero permitir conservar un archivo vacío para que exista la carpeta datos/
 !datos/.gitkeep
+.RDataTmp
